@@ -1,0 +1,31 @@
+<h2>NCYU公布欄</h2>
+<h3>標題</h3>
+<input type="text" id="title"size="30"></input>
+<h3>內容</h3>
+<textarea id="content" id="title"size="50"></textarea>
+<br>
+<button id="btn">送出</button>
+<div id="list">
+  <div id="news">
+<h2>期末考重要訊息</h2>
+    <p>全校期末考全面All Pass!</p><hr>
+  </div>
+</div>
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+let title=document.getElementById("title");
+let content=document.getElementById("content");
+let btn=document.getElementById("btn");
+let list=document.getElementById("list");
+btn.addEventListener("click",news);
+function news(){
+  list.innerHTML=list.innerHTML+`
+  <div class="news">
+  <h2>${title.value}</h2>
+  <p>${content.value}</p><hr>
+  </div>
+  `;
+}
